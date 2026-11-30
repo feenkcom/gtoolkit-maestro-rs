@@ -1,6 +1,9 @@
 | externalAddressMethodsToPatch |
 
 EpMonitor current disable.
+
+{ 'BaselineOfBeacon' . 'Beacon-Core-Tests'. 'Beacon-Core' } do: [ :each | each asPackage removeFromSystem ].
+
 Iceberg enableMetacelloIntegration: false.
 
 NonInteractiveTranscript stdout
