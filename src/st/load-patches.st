@@ -10,6 +10,10 @@ NonInteractiveTranscript stdout
     nextPutAll: 'Patching Pharo Base image...';
     cr.
 
+SmalltalkImage compile: 'repositoriesLocation
+	^ IceLibgitRepository repositoriesLocation' 
+		classified: 'accessing'.
+
 SystemVersion current major = 14 
 	ifTrue: [ 
 		Object 
