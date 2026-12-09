@@ -32,7 +32,7 @@ pub const DEFAULT_IMAGE_NAME: &str = "GlamorousToolkit";
 pub const DEFAULT_IMAGE_EXTENSION: &str = "image";
 
 pub const DEFAULT_PHARO_IMAGE: &str =
-    "https://dl.feenk.com/pharo/Pharo13.0-SNAPSHOT.build.750.sha.81f614957c.arch.64bit.zip";
+    "https://dl.feenk.com/pharo/Pharo13.0-SNAPSHOT.build.755.sha.942a2dff5c.arch.64bit.zip";
 
 pub const SERIALIZATION_FILE: &str = "gtoolkit.yaml";
 pub const DOCKERFILE: &str = "scripts/docker/gtoolkit/Dockerfile";
